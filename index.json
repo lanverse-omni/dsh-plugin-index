@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Lanverse Omni",
+    "zh": "Lanverse Omni"
+  },
+  "description": {
+    "en": "Official-format plugin index for Lanverse Omni — local-first companion and unified project workbench for DeepSeek Harness.",
+    "zh": "Lanverse Omni 官方格式插件索引——本地优先的 DeepSeek Harness 伙伴与统一项目工作台。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "en": "Tools & Workbench",
+          "zh": "工具与工作台"
+        }
+      }
+    },
+    "labels": {
+      "local-first": {
+        "title": {
+          "en": "Local-first",
+          "zh": "本地优先"
+        }
+      },
+      "workbench": {
+        "title": {
+          "en": "Workbench",
+          "zh": "工作台"
+        }
+      },
+      "memory": {
+        "title": {
+          "en": "Memory & continuity",
+          "zh": "记忆与连续性"
+        }
+      },
+      "restore-points": {
+        "title": {
+          "en": "File restore points",
+          "zh": "文件恢复点"
+        }
+      },
+      "event-center": {
+        "title": {
+          "en": "Event center",
+          "zh": "事件中心"
+        }
+      },
+      "companion": {
+        "title": {
+          "en": "Companion",
+          "zh": "桌面陪伴"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@lanverse/dsh-omni",
+      "title": {
+        "en": "Lanverse Omni",
+        "zh": "Lanverse Omni"
+      },
+      "description": {
+        "en": "A local-first companion and unified project workbench for DeepSeek Harness with project continuity memory, explicit file restore points, event inbox and pending-confirmation drafts, local memory, and usage awareness.",
+        "zh": "本地优先的 DeepSeek Harness 伙伴与统一项目工作台，集成项目连续性记忆、显式文件恢复点、事件收件箱与待确认草稿、本地长期记忆与用量感知。"
+      },
+      "icon": "https://raw.githubusercontent.com/lanverse-omni/dsh-plugin-index/main/icon.png",
+      "author": "Lanverse Omni contributors",
+      "homepage": "https://github.com/lanverse-omni/lanverse-omni#readme",
+      "repository": {
+        "url": "https://github.com/lanverse-omni/lanverse-omni"
+      },
+      "metadata": {
+        "category": "tools",
+        "labels": [
+          "local-first",
+          "workbench",
+          "memory",
+          "restore-points",
+          "event-center",
+          "companion"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798442778,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1798557432,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.1 || 0.4.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
